@@ -1,7 +1,7 @@
 Welcome to the Gugudan wiki!
 
-#구구단 출력 문법 
-***// > 주석이라 실행 안되는 부분*** 
+# 구구단 출력 문법 
+**// > 주석이라 실행 안되는 부분**
 
 ```
 import java.util.Scanner;
